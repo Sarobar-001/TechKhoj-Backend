@@ -8,7 +8,7 @@ const pool = new pg.Pool({
 export async function connectDB() {
   try {
     const result = await pool.query('SELECT NOW()');
-    console.log('Database connected at', result.rows[0].now);
+    console.log('Database connected at successfully');
   } catch (err) {
     console.error('Database connection failed:', (err as Error).message);
     process.exit(1);
